@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عمارة المبروكة | تجربة سكنية راقية</title>
+  <meta name="description" content="الموقع التعريفي الرسمي لعمارة المبروكة — فخامة معمارية، إضاءة دافئة، وتشطيبات راقية لزوار خرائط جوجل." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f3ee;
+      --surface: #ffffff;
+      --ink: #1e1c1a;
+      --muted: #676058;
+      --accent: #9a7b5c;
+      --accent-dark: #7a5f45;
+      --border: #e5ded4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Tajawal", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.75; }
+    header { position: sticky; top: 0; z-index: 20; backdrop-filter: blur(12px); background: rgba(246, 243, 238, 0.88); border-bottom: 1px solid var(--border); }
+    .nav { max-width: 1120px; margin: 0 auto; padding: 1rem 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .brand { font-weight: 700; font-size: 1.15rem; letter-spacing: 0.3px; }
+    .nav-links { display: flex; gap: 1.25rem; list-style: none; font-size: 0.95rem; }
+    .nav-links a { text-decoration: none; color: var(--ink); }
+    .nav-links a:hover { color: var(--accent-dark); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.75rem 1.35rem; border-radius: 999px; text-decoration: none; font-weight: 500; transition: 0.2s ease; border: 1px solid transparent; }
+    .btn-primary { background: var(--ink); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-outline { border-color: var(--border); color: var(--ink); background: var(--surface); }
+    .hero { max-width: 1120px; margin: 2.5rem auto 0; padding: 0 1.25rem 3.5rem; }
+    .hero-card { background: linear-gradient(135deg, #231f1c 0%, #3d342c 100%); color: #f9f6f1; border-radius: 28px; padding: clamp(2rem, 5vw, 4.5rem); box-shadow: 0 24px 60px rgba(30, 28, 26, 0.12); }
+    .eyebrow { color: #dec8aa; font-size: 0.9rem; margin-bottom: 0.75rem; }
+    h1 { font-size: clamp(2rem, 4.5vw, 3.35rem); line-height: 1.2; font-weight: 700; margin-bottom: 1rem; }
+    .hero p { max-width: 62ch; color: rgba(249, 246, 241, 0.88); font-size: 1.08rem; margin-bottom: 1.75rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+    section { max-width: 1120px; margin: 0 auto; padding: 2.5rem 1.25rem; }
+    .section-title { font-size: 1.75rem; margin-bottom: 0.5rem; }
+    .section-sub { color: var(--muted); margin-bottom: 1.75rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 1.5rem; }
+    .card h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
+    .card p { color: var(--muted); font-size: 0.97rem; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+    .gallery-item { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; }
+    .gallery-item img { width: 100%; height: 220px; object-fit: cover; display: block; background: #ebe4da; }
+    .gallery-meta { padding: 0.9rem 1rem; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; font-size: 0.9rem; }
+    .gallery-meta a { color: var(--accent-dark); text-decoration: none; font-weight: 500; }
+    .contact-box { background: var(--surface); border: 1px solid var(--border); border-radius: 24px; padding: 2rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; }
+    footer { max-width: 1120px; margin: 2rem auto 3rem; padding: 1.25rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.92rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+    @media (max-width: 680px) { .nav-links { display: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="brand">عمارة المبروكة</div>
+      <ul class="nav-links">
+        <li><a href="#vision">الرؤية</a></li>
+        <li><a href="#gallery">المعرض</a></li>
+        <li><a href="#location">الموقع</a></li>
+      </ul>
+      <a class="btn btn-primary" href="https://maps.app.goo.gl/udJ2o3ik6w43KssU8" target="_blank" rel="noopener">الاتجاهات</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-card">
+        <div class="eyebrow">تصميم معماري هادئ • إضاءة دافئة • تشطيبات مختارة</div>
+        <h1>عمارة المبروكة</h1>
+        <p>واجهة سكنية تعكس الرقي والهدوء من اللحظة الأولى، تجمع بين الرخام الفاتح، التكسيات الخشبية الدافئة، والممرات المضيئة بعناية لتمنح الزوار والمقيمين تجربة واضحة وموثوقة عبر خرائط جوجل.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://maps.app.goo.gl/udJ2o3ik6w43KssU8" target="_blank" rel="noopener">فتح الموقع على خرائط جوجل</a>
+          <a class="btn btn-outline" href="https://drive.google.com/drive/folders/10KEX9tUEdy64waflJsBd-Nk1TEKm4TrZ" target="_blank" rel="noopener">استعراض مجلد الصور الكامل</a>
+        </div>
+      </div>
+    </section>
+    <section id="vision">
+      <h2 class="section-title">تفاصيل تبرز جودة المبنى</h2>
+      <p class="section-sub">عناصر معمارية مصممة لتقديم انطباع واضح ومباشر للباحثين عن السكن.</p>
+      <div class="grid-3">
+        <div class="card"><h3>واجهة وإضاءة ليلية</h3><p>إبراز الكتلة المعمارية والفتحات الرأسية بإضاءة خطية متوازنة تعزز حضور المبنى ليلاً.</p></div>
+        <div class="card"><h3>مداخل وممرات رحبة</h3><p>أرضيات رخامية لامعة مع تكسيات خشبية ومرايا جانبية تمنح إحساساً بالاتساع والهدوء.</p></div>
+        <div class="card"><h3>تشطيبات داخلية عملية</h3><p>توزيع مدروس للإضاءة المخفية والأسطح المحايدة لتسهيل التنسيق وتأثيث الوحدات.</p></div>
+      </div>
+    </section>
+    <section id="gallery">
+      <h2 class="section-title">معرض صور عمارة المبروكة</h2>
+      <p class="section-sub">صور العمارة من المجلد المعتمد على Google Drive — اضغط «عرض في Drive» لمشاهدة أي صورة بحجمها الكامل.</p>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+    <section id="location">
+      <div class="contact-box">
+        <div>
+          <h2 class="section-title" style="margin-bottom: 0.25rem;">الوصول والتواصل</h2>
+          <p class="section-sub" style="margin-bottom: 0;">استخدم الرابط المباشر للوصول إلى العمارة عبر خرائط جوجل أو مشاركة الملف مع الزوار.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://maps.app.goo.gl/udJ2o3ik6w43KssU8" target="_blank" rel="noopener">خرائط جوجل</a>
+          <a class="btn btn-outline" href="https://drive.google.com/drive/folders/10KEX9tUEdy64waflJsBd-Nk1TEKm4TrZ" target="_blank" rel="noopener">مجلد الصور</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span>© عمارة المبروكة</span>
+    <span>جاهز للنشر عبر GitHub Pages</span>
+  </footer>
+  <script>
+    const photos = [
+      { name: "IMG-20261220-WA0023.jpg", url: "https://drive.google.com/file/d/14T8g4T65EurU-6vO6DK5TiG1akLzXVAD/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0025.jpg", url: "https://drive.google.com/file/d/1xSzhAAl74TqTmcQ7FmlK_noG445U7a9f/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0020.jpg", url: "https://drive.google.com/file/d/11eW9T65peCneTYQ9E2aR0DsUNIKo64Ak/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0007.jpg", url: "https://drive.google.com/file/d/1VNe39M2LkllIIyheR1osl5hhAkpiKp42/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0013.jpg", url: "https://drive.google.com/file/d/1mgHSiT7T3HiEutH0NANZ17eWXov6QvJP/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0028.jpg", url: "https://drive.google.com/file/d/1BJUfGiBbnu3uZvnQVPZ_ijwzqAiY6XSP/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0019.jpg", url: "https://drive.google.com/file/d/1bDt1uyunFMuurMNqm36DhW_5Fwqa87aj/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0012.jpg", url: "https://drive.google.com/file/d/1PqyYOLVXqiafkYo_h-u5JqZx4xt0CSwP/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0022.jpg", url: "https://drive.google.com/file/d/1xgl1azGCXC-JUVLkpJ5gxRllAOP20fwC/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0006.jpg", url: "https://drive.google.com/file/d/12-NOeHGO9hWZBDCIBl7cFDwdvVOEjHbt/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0016.jpg", url: "https://drive.google.com/file/d/1IZMd0hmSttyrMCejNTrXketHHex0qHSH/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0026.jpg", url: "https://drive.google.com/file/d/1fO_hJDl3ofhE5oRqc5E7gDP0qTQ_6zm1/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0009.jpg", url: "https://drive.google.com/file/d/1yz3SwkeatnyasbaF6RyW3REpU9MKPS7d/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0015.jpg", url: "https://drive.google.com/file/d/11Dw-G1vEUAlud5VmpEzsIcKhso0i4mVn/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0008.jpg", url: "https://drive.google.com/file/d/1Yoe-pKbERaaSqgYC1uAUvGe_QRSMvB4f/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0011.jpg", url: "https://drive.google.com/file/d/1sfzL7rMGuih2ISQ1XvhtHlf7z7lRIolN/view?usp=drivesdk" },
+      { name: "IMG-20261220-WA0021.jpg", url: "https://drive.google.com/file/d/1C2hpow9EFDqY9P_TyPk4CIp_CgkA40MX/view?usp=drivesdk" }
+    ];
+    const grid = document.getElementById("galleryGrid");
+    photos.forEach((p, idx) => {
+      const fileId = p.url.match(/\/d\/([^/]+)/)[1];
+      const thumb = `https://drive.google.com/thumbnail?id=${fileId}&sz=w1200`;
+      const card = document.createElement("article");
+      card.className = "gallery-item";
+      card.innerHTML = `
+        <img src="${thumb}" alt="صورة عمارة المبروكة ${idx + 1}" loading="lazy" onerror="this.style.display='none'" />
+        <div class="gallery-meta">
+          <span>لقطة ${idx + 1}</span>
+          <a href="${p.url}" target="_blank" rel="noopener">عرض في Drive</a>
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+  </script>
+</body>
+</html>
